@@ -26,7 +26,7 @@ Sensors were installed at the GIS Lab room entrance. The two ultrasonic sensors 
 
 ```
 ┌─────────────┐    ┌─────────────┐    ┌──────────┐    ┌───────────┐
-│   Sensors   │───▶│   Cayenne   │───▶│   LoRa   │───▶│   FROST   │
+│   Sensors   │──▶│   Cayenne   │───▶│   LoRa   │──▶│   FROST   │
 │ SCD41, SHT40│    │   Encoder   │    │  Uplink  │    │  Server   │
 │ BLE, US x2  │    └─────────────┘    └──────────┘    └─────┬─────┘
 └─────────────┘                                             │
