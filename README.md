@@ -122,6 +122,3 @@ An alternative model was also explored using: BLE count, CO₂ level, CO₂ rate
 - Kim J, et al. *Estimation of Occupancy Using IoT Sensors and a CO₂-Based Machine Learning Model.* Sensors, 2023.
 - Yang S, et al. *A real-time occupancy detection system via sensor array and cloud platform.* Sensors and Actuators A, 2021.
 
-## License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
